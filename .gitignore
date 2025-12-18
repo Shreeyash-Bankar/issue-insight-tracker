@@ -1,0 +1,14 @@
+# node
+node_modules/
+npm-debug.log
+yarn.lock
+
+# build outputs
+dist/
+build/
+
+# docker
+*.log
+
+# OS
+.DS_Store
